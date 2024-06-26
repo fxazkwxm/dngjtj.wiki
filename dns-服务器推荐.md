@@ -1,5 +1,7 @@
 移动:
+
 国内:https://doh.pub/dns-query
+
 国外:https://doh.opendns.com/dns-query
 
 电信 国内用阿里云 国外用阿里云或者就上面国外的
